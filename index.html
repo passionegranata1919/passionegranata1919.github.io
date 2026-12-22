@@ -217,6 +217,12 @@ nav a:hover { color: var(--oro); }
 }
 .actions {
   display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+.actions-row {
+  display: flex;
   justify-content: center;
   gap: 18px;
   flex-wrap: wrap;
@@ -345,16 +351,25 @@ footer {
     </div>
 
     <div class="actions">
-      <a class="btn btn-primary"
-         href="https://www.facebook.com/passionegranata1"
-         target="_blank" rel="noopener noreferrer">
-        <span aria-hidden="true">f</span> SEGUICI SU FACEBOOK
-      </a>
       <!-- Inserire qui il link Amazon definitivo quando disponibile. -->
       <a class="btn btn-amazon" id="amazon" href="#contatti">
         <span style="font-size:25px" aria-hidden="true">a</span>
         ORDINA SU AMAZON
       </a>
+      <div class="actions-row">
+        <a class="btn btn-primary"
+           href="https://www.facebook.com/passionegranata1"
+           target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">f</span> SEGUICI SU FACEBOOK
+        </a>
+        <!-- Inserire qui il link Instagram definitivo. -->
+        <a class="btn btn-primary"
+           id="instagram"
+           href="https://instagram.com/passionegranata_sa"
+           target="_blank" rel="noopener noreferrer">
+          <span aria-hidden="true">◎</span> SEGUICI SU INSTAGRAM
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -407,7 +422,7 @@ footer {
     contattaci.
   </p>
   <br>
-  <a class="btn btn-primary" href="mailto:INSERISCI-LA-TUA-EMAIL">CONTATTACI</a>
+  <a class="btn btn-primary" href="mailto:1919passionegranata@gmail.com">CONTATTACI</a>
 </section>
 </main>
 
